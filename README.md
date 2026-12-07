@@ -39,7 +39,7 @@ Google Calendar.
 
 | Var | Default | Meaning |
 |---|---|---|
-| `RUN_EVERY_MINUTES` | `5` | How often a run actually does work (≤ 60). |
+| `RUN_EVERY_MINUTES` | `5` | How often a run actually does work (≤ 60). The cron fires every 5 minutes, so use a multiple of 5 or also change the cron in `wrangler.jsonc`. |
 | `TRANSIT_BEFORE_MINUTES` | `120` | How long before a class counts as transit (< 1440). |
 | `TRANSIT_AFTER_MINUTES` | `120` | How long after a class counts as transit (< 1440). |
 | `BREAK_MAX_MINUTES` | `120` | Gap between events still counted as one block (< 1440). |
